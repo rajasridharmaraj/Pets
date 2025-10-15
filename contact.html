@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+      
+   <link rel="stylesheet" href="index.css">
+   <style>
+    @media (max-width: 768px) {
+      .footer{
+        margin-top: 50px;
+      }
+    }
+
+    /* file Section */
+.file-section {
+  padding: 70px 8%;
+}
+
+.file-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.file-form {
+  flex: 1 1 55%;
+}
+
+.file-form h2 {
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.file-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.file-form textarea,
+.file-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+}
+
+.file-form textarea {
+  resize: none;
+  height: 150px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  width: 120px;
+  padding: 10px;
+  background: transparent;
+  color: #ff5a5f;
+  border: 2px solid #ff5a5f;
+  border-radius: 5px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #ff5a5f;
+  color: #fff;
+}
+
+/* Info Section */
+.file-info {
+  flex: 1 1 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.info-item i {
+  font-size: 22px;
+  color: #ff5a5f;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .file-container {
+    flex-direction: column;
+  }
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .file-section {
+    padding: 50px 5%;
+    margin-top: 500px;
+  }
+}
+    
+   </style>
+</head>
+<body>
+    <!-- Preloader
+  <div id="preloader">
+    <div class="loader-wrapper">
+      <div class="loader-circle">
+        <div class="paw"><img src="images/logo.png" alt=""></div>
+      </div>
+      <div class="stop">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div> -->
+   <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="PetCare Logo">
+  </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="call-btn">01654.066.456</a>
+    <div class="menu-toggle"><i class="fa fa-bars"></i></div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero1">
+    <div class="hero-text1" data-aos="fade-right">
+      <h4>We help to groom your pet</h4>
+      <h1>We Care Your Pets.</h1>
+      <p>Consectetur adipiscing elit,sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+      <a href="#">Contact Now →</a>
+    </div>
+    
+  </section>
+ <div class="hero-img1">
+      <img src="images/medical-test-with-red-stethoscope.jpg" alt="Pet Image">
+    </div>
+    
+  <!-- file Section -->
+  <section class="file-section"data-aos="fade-up-left">
+    <div class="file-container">
+      
+      <div class="file-form">
+        <h2>Get in Touch</h2>
+        <form>
+          <textarea placeholder="Enter Message" required></textarea>
+          <div class="form-row">
+            <input type="text" placeholder="Enter your name" required>
+            <input type="email" placeholder="Email" required>
+          </div>
+          <input type="text" placeholder="Enter Subject" required>
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+
+      <div class="file-info">
+        <div class="info-item">
+          <i class="fa-solid fa-house"></i>
+          <div>
+            <p><strong>Buttonwood, California.</strong></p>
+            <p>Rosemead, CA 91770</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <p><strong>+1 253 565 2365</strong></p>
+            <p>Mon to Fri 9am to 6pm</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <p><strong>support@colorlib.com</strong></p>
+            <p>Send us your query anytime!</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+    
+
+    <footer class="footer"data-aos="fade-down-right">
+  <div class="footer-container">
+    <!-- Left: Logo + Social Icons -->
+    <div class="footer-logo">
+      <img src="images/logo.png" alt="PetCare Logo">
+      <p>Lorem ipsum dolor sit amet, adipiscing elit, sed do eiusmod tempor elit.</p>
+      <div class="social-icons"data-aos="zoom-out">
+        <a href=""><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <!-- Right: Footer Links -->
+    <div class="footer-links">
+      <div class="column">
+        <h4>Company</h4>
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Cases</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="column">
+        <h4>Services</h4>
+        <a href="#">Commercial Cleaning</a>
+        <a href="#">Office Cleaning</a>
+        <a href="#">Building Cleaning</a>
+        <a href="#">Floor Cleaning</a>
+        <a href="#">Apartment Cleaning</a>
+      </div>
+      <div class="column">
+         <h4>Get in Touch</h4>
+         <p><img src="images/call.png" alt="" class="facebook">152-515-6565</p>
+        <p> <img src="images/email (1).png" alt="" class="email">Demomail@gmail.com</p>
+        <p> <img src="images/location-pin.png" alt="" class="location">New Orleans, USA</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright ©2025 All rights reserved | This template is made with <span style="color:red;">❤</span> by Colorlib</p>
+  </div>
+</footer>
+
+
+
+
+
+<!-- image -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+
+<script>
+  // Wait for page load
+  window.addEventListener("load", () => {
+    // Set timeout for 4 seconds
+    setTimeout(() => {
+      const preloader = document.getElementById("preloader");
+      preloader.classList.add("fade-out"); // Fade out
+      // Optionally remove from DOM after fade-out
+      setTimeout(() => {
+        preloader.style.display = "none";
+        document.getElementById("content").classList.remove("hidden");
+      }, 1000); // matches CSS transition duration
+    }, 4000); // 4 seconds
+  });
+</script>
+
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
